@@ -48,8 +48,8 @@
 
 
 
-## 📁 Project Structure
-face_pay/
+## 📁 Project Structure  
+```face_pay/  
 ├── admin_panel/                     # Web dashboard for station admins  
 │   ├── index.html                   # Admin landing page  
 │   ├── station_control.html         # Live station-wise control panel  
@@ -60,15 +60,15 @@ face_pay/
 │   └── index01.html                 # Optional/backup HTML file  
 │  
 ├── dataset/                         # Stores captured face images  
-├── FlutterAPP/                     # Both user and station node apps  
-│   ├── Station_node_simation_app    #Flutter app simulates the station node that captures face for exit and entry  
-│   ├── User_app                     #Flutter appp for user  
+├── FlutterAPP/                      # Both user and station node apps  
+│   ├── Station_node_simation_app    # Flutter app simulates the station node that captures face for exit and entry  
+│   ├── User_app                     # Flutter appp for user  
 │  
 ├── embeddings.npz                   # Numpy file storing face embeddings  
 ├── face_new.py                      # Face detection & embedding logic (InsightFace)  
 ├── server.py                        # Main Flask backend (CORS-enabled API)  
 └── __pycache__/                     # Python bytecode cache  
-
+```
 
 
 ---
